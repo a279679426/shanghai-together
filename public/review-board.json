@@ -1,0 +1,1086 @@
+{
+  "exportedAt": "2026-11-05T14:59:38+08:00",
+  "stats": {
+    "published": 86,
+    "archived": 0,
+    "groups": 27,
+    "reviewQueue": 81,
+    "duplicatesRemoved": 0,
+    "parsedUnique": 17,
+    "duplicateObservations": 17,
+    "duplicateCandidates": 0,
+    "canonicalEvents": 76,
+    "occurrences": 86,
+    "changes": 0,
+    "alerts": 0,
+    "bySource": {
+      "上海博物馆": 3,
+      "上海市政府活动预告": 22,
+      "中国上海国际艺术节": 18,
+      "Meetup 公开页面": 20,
+      "豆瓣上海同城": 10,
+      "梅赛德斯-奔驰文化中心": 5,
+      "上海图书馆": 5,
+      "活动行公开页面": 3
+    },
+    "byCategory": {
+      "文化展览": 13,
+      "读书手作": 6,
+      "演出娱乐": 31,
+      "跑步户外": 4,
+      "球类运动": 3,
+      "语言交换": 7,
+      "兴趣聚会": 7,
+      "亲子体验": 13,
+      "桌游棋类": 2
+    },
+    "requests": 5
+  },
+  "reviewQueue": [
+    {
+      "id": "gov-90e98758ef84d3d72dfb",
+      "name": "《每一个都重要》公益桌游大冒险",
+      "issues": [
+        "malformed_date"
+      ],
+      "source": "上海市政府活动预告",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261029/b7ae71cbb0d4453c893c3417c8b8fa0c.html",
+      "start": "2026-11-14",
+      "location": "凉城路2130号北楼3楼活动室",
+      "reviewStatus": null
+    },
+    {
+      "id": "gov-f0f22857960aabf3413f",
+      "name": "锦韵珠华",
+      "issues": [
+        "weekday_conflict"
+      ],
+      "source": "上海市政府活动预告",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261029/b7ae71cbb0d4453c893c3417c8b8fa0c.html",
+      "start": "2026-11-07T10:00:00+08:00",
+      "location": "大连路1409号碳秘馆二楼阅读区",
+      "reviewStatus": null
+    },
+    {
+      "id": "museum-a4ddf12b7669c6f4b780",
+      "name": "全球规模最大的美洲古代文明大展7月9日起重磅开展！",
+      "issues": [
+        "promotional_duplicate"
+      ],
+      "source": "上海博物馆",
+      "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/I00005070",
+      "start": "2026-07-09",
+      "location": "东馆：上海市浦东新区世纪大道1952号",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-1876444317311",
+      "name": "比利时列日大学HEC高商管理学院EMBA硕士（2026上海秋季班)",
+      "issues": [
+        "category_unconfirmed"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/1876444317311?qd=8828363103856",
+      "start": "2027-01-09",
+      "location": "上海长宁法华镇路",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-1879040305100",
+      "name": "AI Engineer Shanghai 2026",
+      "issues": [
+        "category_unconfirmed"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/1879040305100",
+      "start": "2026-11-05",
+      "location": "上海闵行红松东路1116号上海虹桥祥源希尔顿酒店",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-1883650447800",
+      "name": "Data In Motion｜具身智能的下一场数据战",
+      "issues": [
+        "category_unconfirmed"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/1883650447800",
+      "start": "2026-11-05",
+      "location": "上海浦东浦东新区海科路1650号(张江AI小镇服务中心3楼)",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-3882242123900",
+      "name": "11.10金茂酒店!| 2026可持续发展论坛重磅嘉宾呈现!专业人士实名赠票80张",
+      "issues": [
+        "outside_scope"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/3882242123900?qd=8828363103856",
+      "start": "2026-11-10",
+      "location": "上海浦东浦东世纪大道88号上海金茂君悦大酒店",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-4883044531900",
+      "name": "幸福的习惯高峰论坛",
+      "issues": [
+        "category_unconfirmed",
+        "outside_scope"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/4883044531900",
+      "start": "2026-11-07",
+      "location": "上海杨浦复旦大学经济学院一楼睿郡报告厅(国权路579号A栋)",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-4883088726900",
+      "name": "GEW2026 ｜全球创业周中国站观众招募正式开启",
+      "issues": [
+        "category_unconfirmed",
+        "outside_scope"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/4883088726900",
+      "start": "2026-11-10",
+      "location": "上海杨浦复兴岛(复兴云厅 /B 馆 / 云宇星空大楼 /星火社区)",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-4883658575000",
+      "name": "第十五届金砖论坛2026中国城市更新运营者大会",
+      "issues": [
+        "category_unconfirmed",
+        "outside_scope"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/4883658575000",
+      "start": "2026-11-12",
+      "location": "上海黄浦会馆街55号绿地外滩中心T3幢二层会议中心(一层门口红色地毯)",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-5883672336511",
+      "name": "11月28-29日上海交通大学全球创新管理高级研修班公开课《基于全球化的项目管理》",
+      "issues": [
+        "category_unconfirmed"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/5883672336511?qd=8828363103856",
+      "start": "2026-11-28",
+      "location": "上海长宁交大长宁校区",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-7865513882600",
+      "name": "⚡️ 2026 Google Devfest 谷歌开发者节",
+      "issues": [
+        "category_unconfirmed"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/7865513882600",
+      "start": "2026-11-07",
+      "location": "上海闵行中庚聚龙酒店 3 楼",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-7881963324600",
+      "name": "AI·落地有声 - 2026 AI · 营销大会",
+      "issues": [
+        "category_unconfirmed",
+        "outside_scope"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/7881963324600",
+      "start": "2026-11-25",
+      "location": "上海浦东浦东新区银城中路501号上海中心大宴会厅二层",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-7884730684711",
+      "name": "AI电商新战局，从技术到业务落地，掘金全球市场",
+      "issues": [
+        "category_unconfirmed"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/7884730684711",
+      "start": "2026-11-06",
+      "location": "上海徐汇云锦路701号西岸智塔东塔楼五层",
+      "reviewStatus": null
+    },
+    {
+      "id": "huodongxing-8880833293300",
+      "name": "第24届餐饮界双创论坛&第10届餐饮界年度影响力颁奖盛典",
+      "issues": [
+        "category_unconfirmed",
+        "outside_scope"
+      ],
+      "source": "活动行公开页面",
+      "url": "https://www.huodongxing.com/event/8880833293300",
+      "start": "2026-11-11",
+      "location": "上海浦东上海浦东上海新国际博览中心会议厅",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-314488420",
+      "name": "官方上海 WordPress Meetup 线下聚会｜开发者/设计师/站长 同城集结",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/wordpress-meetup-shanghai/events/314488420/",
+      "start": "2026-11-30T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316137126",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/316137126/",
+      "start": "2026-09-05T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316149376",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/316149376/",
+      "start": "2026-10-24T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316236117",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/316236117/",
+      "start": "2026-09-12T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316440983",
+      "name": "65%+ OFF! Blockchain User Certification Course (Self Paced) Online",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "outside_scope"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-startup-idea-to-ipo/events/316440983/",
+      "start": "2026-11-10T10:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316646263",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/316646263/",
+      "start": "2026-10-31T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316797300",
+      "name": "Inkwell's Fall Creative Writing Retreat!",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "session_duration_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/316797300/",
+      "start": "2026-11-06T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316825892",
+      "name": "Friday World Folks Meetup (31 spots only)",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/316825892/",
+      "start": "2026-10-23T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316850213",
+      "name": "Sunday Afternoon World Mates Meetup",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/316850213/",
+      "start": "2026-10-25T15:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316880523",
+      "name": "The Fiction Workshop",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/316880523/",
+      "start": "2026-10-27T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316922237",
+      "name": "Friday World Folks Meetup (31 spots only)",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/316922237/",
+      "start": "2026-10-30T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316933230",
+      "name": "International Student Exchange Talkspace",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/second-languages-communication-talkspace/events/316933230/",
+      "start": "2026-10-31T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316933239",
+      "name": "Saturday Shanghai Board Games in Fudan University Science park",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/second-languages-communication-talkspace/events/316933239/",
+      "start": "2026-10-31T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-316944434",
+      "name": "Sunday Scribbles (Free-writing Time)",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/316944434/",
+      "start": "2026-11-01T16:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317015972",
+      "name": "Inkwell's Reading Group",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/317015972/",
+      "start": "2026-11-02T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317023054",
+      "name": "Shanghai e-commerce and cb startup",
+      "issues": [
+        "city_unconfirmed"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/cross-border-ecommerce-hub-shanghai/events/317023054/",
+      "start": "2026-11-06T20:00:00+08:00",
+      "location": "延安东路550号 延安东路550号 Huang Pu Qu Sh",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317045147",
+      "name": "International golf hitting partner",
+      "issues": [
+        "city_unconfirmed",
+        "online",
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/tokyo-golf-lessons-meetup/events/317045147/",
+      "start": "2026-11-08T18:00:00+08:00",
+      "location": "Online event",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317059896",
+      "name": "Learn & Play Shanghai Mahjong｜Fun Board Game for Beginners",
+      "issues": [
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-help-each-other-experience-growth-meetup-group/events/317059896/",
+      "start": "2026-11-08T14:00:00+08:00",
+      "location": "Que Xihui 3rd Floor, No. 833 Xinzha Road, Jing’an Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317070906",
+      "name": "The Fiction Workshop",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/317070906/",
+      "start": "2026-11-10T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317118253",
+      "name": "Suzhou Creek and North Bund Walking Tour",
+      "issues": [
+        "outside_scope"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/meetup-group-gseyjomy/events/317118253/",
+      "start": "2026-11-13T19:30:00+08:00",
+      "location": "Outsie exit 3 of Tiantong Road station (天潼路站) on metro line 10/12 Intersection of Tiantong Road (天潼路) and Henan Road (河南路) Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317127919",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/317127919/",
+      "start": "2026-11-14T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317141526",
+      "name": "Weekend Language Exchange Talkspace",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/second-languages-communication-talkspace/events/317141526/",
+      "start": "2026-11-01T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317141972",
+      "name": "Sunday Scribbles (Free-writing Time)",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/317141972/",
+      "start": "2026-11-15T16:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317141975",
+      "name": "Sunday Afternoon World Mates Meetup",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/317141975/",
+      "start": "2026-11-01T15:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317143577",
+      "name": "留学生Free-Sunday Chinese Talkspace Meetup复旦汉语角",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/second-languages-communication-talkspace/events/317143577/",
+      "start": "2026-11-01T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317159424",
+      "name": "Shanghai Explorer English Corner-Free Meetup in Xuhui",
+      "issues": [
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-explorer-english-corner/events/317159424/",
+      "start": "2026-11-06T20:00:00+08:00",
+      "location": "汉内HanNēFlorist 徐汇区复兴中路1466-2汉内HanNēFlorist shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317160512",
+      "name": "Changxing Island Mandarin Picking Day Trip",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-chinese-as-a-second-language-meetup-group/events/317160512/",
+      "start": "2026-11-07T10:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317166890",
+      "name": "🍹🌇 Afterwork: Sips & Social Evening Meetup",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-social-friends/events/317166890/",
+      "start": "2026-11-11T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317174282",
+      "name": "Bailian Zhonghuan Shopping Mall",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317174282/",
+      "start": "2026-11-03T20:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317188255",
+      "name": "Jingan gymnasium Friday social badminton event",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "title_weekday_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317188255/",
+      "start": "2026-11-04T18:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317188463",
+      "name": "Poetry Writing Workshop",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/317188463/",
+      "start": "2026-11-04T18:30:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317188635",
+      "name": "Jingan gymnasium Tuesday social badminton event",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "title_weekday_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317188635/",
+      "start": "2026-11-04T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317189082",
+      "name": "Bailian Zhonghuan Shopping Mall",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317189082/",
+      "start": "2026-11-04T20:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317191254",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/317191254/",
+      "start": "2026-11-21T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317203434",
+      "name": "Jingan gymnasium Friday social badminton event",
+      "issues": [
+        "title_weekday_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317203434/",
+      "start": "2026-11-05T18:00:00+08:00",
+      "location": "Jing'an Gymnasium Parking Lot 123 Nan Yang Lu Jing An Qu Sh",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317204418",
+      "name": "Bailian Zhonghuan Shopping Mall",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317204418/",
+      "start": "2026-11-05T20:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317208243",
+      "name": "Beginner Japanese Class (N5–N3) — Practical Japanese Online via myRenaissance",
+      "issues": [
+        "city_unconfirmed",
+        "online",
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/myrenaissance/events/317208243/",
+      "start": "2026-11-06T01:00:00+08:00",
+      "location": "Online event",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317212040",
+      "name": "【Inbound Private Trip】Shanghai/Suzhou/Hangzhou/Wuzhen 9-Day Indepth Tour",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "outside_scope",
+        "session_duration_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/okdealtravelchina/events/317212040/",
+      "start": "2026-11-06T07:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317217401",
+      "name": "Let's meet up for beautiful french wines which made from independent winemakers!",
+      "issues": [
+        "session_duration_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/dramamoves-com-wine/events/317217401/",
+      "start": "2026-11-06T12:00:00+08:00",
+      "location": "Dramamoves.com Projects 106 Xikang Road Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317217982",
+      "name": "Kendo Training in Tokyo | Kendo Spirit Dojo",
+      "issues": [
+        "city_unconfirmed",
+        "online",
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/kendospirit-dojo/events/317217982/",
+      "start": "2026-11-06T15:00:00+08:00",
+      "location": "Online event",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317219074",
+      "name": "【Chinese Tarot Experience】1-Hr Personal Private I Ching Divination&Bazi Reading",
+      "issues": [
+        "outside_scope"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghaiurbanexperience/events/317219074/",
+      "start": "2026-11-06T18:00:00+08:00",
+      "location": "Beijing West Road, near Jing An Temple Metro station Beijing West Road, near Jing An Temple Metro station Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317219176",
+      "name": "ＣＧＳ——Address Location Instructions：—in—Ｓｈ­ａｎｇｈａｉ 上海",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/dnd5th/events/317219176/",
+      "start": "2026-11-06T18:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317219389",
+      "name": "Fintech & Startup Networking - After-Work Chill Out - Weekday Edition",
+      "issues": [
+        "city_unconfirmed"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/fintech-hub-china/events/317219389/",
+      "start": "2026-11-06T19:00:00+08:00",
+      "location": "延安东路550号 延安东路550号 Huang Pu Qu Sh",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317219395",
+      "name": "Shanghai Xuyan • 叙宴叙敦煌",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghaiurbanexperience/events/317219395/",
+      "start": "2026-11-06T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317219471",
+      "name": "Jingan gymnasium Tuesday social badminton event",
+      "issues": [
+        "title_weekday_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/events/317219471/",
+      "start": "2026-11-06T19:00:00+08:00",
+      "location": "Jing'an Gymnasium Parking Lot 123 Nan Yang Lu Jing An Qu Sh",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317220993",
+      "name": "迎光棍节特辑｜魔都90后&95后高颜值·高质量单身派对 Shanghai Singles Mixer",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-fun/events/317220993/",
+      "start": "2026-11-07T19:30:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317235761",
+      "name": "China isn’t hard. It’s just differentnt.",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shbusiness/events/317235761/",
+      "start": "2026-11-07T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317235765",
+      "name": "The Medical Tourism Monetization Blueprint",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shrocks/events/317235765/",
+      "start": "2026-11-07T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317235771",
+      "name": "The China Healthcare Conversation Starts Here",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shbusiness/events/317235771/",
+      "start": "2026-11-07T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317235772",
+      "name": "Let's meet (online or offline) and talk business",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "outside_scope"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shrocks/events/317235772/",
+      "start": "2026-11-07T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317237494",
+      "name": "Every Sat【Drink Your Fortune】Chinese Style Pub Crawl Guided Bar Hopping Night",
+      "issues": [
+        "outside_scope",
+        "session_duration_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghaiurbanexperience/events/317237494/",
+      "start": "2026-11-07T19:00:00+08:00",
+      "location": "100 Xiangyang Road (N) China, Shang Hai Shi, Xu Hui Qu, Xiang Yang Bei Lu, 100号甲 邮政编码: 200041 Xu Hui Qu",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317248316",
+      "name": "Book club 5月23下午 世纪公园草坪英文读书会- Principles by Ray Dalio",
+      "issues": [
+        "title_date_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/meetup-group-gseyjomy/events/317248316/",
+      "start": "2026-11-08T10:00:00+08:00",
+      "location": "People's Square subway station exit 17 People's Square subway station Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317249362",
+      "name": "myRenaissance English ・Professional & Personal Use",
+      "issues": [
+        "city_unconfirmed",
+        "online",
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/myrenaissance/events/317249362/",
+      "start": "2026-11-08T12:00:00+08:00",
+      "location": "Online event",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317250216",
+      "name": "Book club 5月23下午 世纪公园草坪英文读书会- Principles by Ray Dalio",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "title_date_conflict"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-travelers/events/317250216/",
+      "start": "2026-11-08T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317251950",
+      "name": "Taichi class",
+      "issues": [
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-tai-chi-group/events/317251950/",
+      "start": "2026-11-08T16:00:00+08:00",
+      "location": "上海阿纳迪酒店 Linhong road No7, Changning district Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317266150",
+      "name": "JAZZY KNIGHTS - Chess & Live Music",
+      "issues": [
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-beer-chess/events/317266150/",
+      "start": "2026-11-08T18:00:00+08:00",
+      "location": "12S Blues Bar No.555, Haifang Road Block 8 Room 102, Jing'an Shanghai China Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317268920",
+      "name": "Shanghai Qin Dynasty Culture VR Immersive Exploration Experience Ticket 秦潮觉醒XR体验",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghaiurbanexperience/events/317268920/",
+      "start": "2026-11-09T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317270432",
+      "name": "ACTING TRIAL CLASSES at HART Studio 表演试听课",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/shanghai-fun/events/317270432/",
+      "start": "2026-11-08T15:30:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317275663",
+      "name": "Realities of Coaching: Managing the Risks Nobody Talks About",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/motivateshanghai/events/317275663/",
+      "start": "2026-11-08T17:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317282870",
+      "name": "FILIPINO FEAST",
+      "issues": [
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/tori-ji-social-group/events/317282870/",
+      "start": "2026-11-09T19:30:00+08:00",
+      "location": "Tori-Ji 549 Xinhui Road Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317282990",
+      "name": "YAKITORI OMAKASE NIGHT",
+      "issues": [
+        "outside_shanghai"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/tori-ji-social-group/events/317282990/",
+      "start": "2026-11-16T18:00:00+08:00",
+      "location": "Tori-Ji 549 Xinhui Road Shanghai",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-317289553",
+      "name": "杭州英语角 Hangzhou Language Talkspace",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location",
+        "outside_scope"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/second-languages-communication-talkspace/events/317289553/",
+      "start": "2026-11-05T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-bbwpgtyjcpbvb",
+      "name": "Inkwell's Reading Group",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/inkwellshanghai/events/bbwpgtyjcpbvb/",
+      "start": "2026-11-16T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-hcqgbvyjcpbrb",
+      "name": "Friday World Folks Meetup (31 spots only)",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/hcqgbvyjcpbrb/",
+      "start": "2026-11-13T19:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-rjjlbvyjcpbtb",
+      "name": "Sunday Afternoon World Mates Meetup",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/rjjlbvyjcpbtb/",
+      "start": "2026-11-15T15:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    },
+    {
+      "id": "meetup-thfnzsyjcpblc",
+      "name": "Saturday afternoon Language Mix in Changning 长宁",
+      "issues": [
+        "city_unconfirmed",
+        "missing_location"
+      ],
+      "source": "Meetup 公开页面",
+      "url": "https://www.meetup.com/language-mix/events/thfnzsyjcpblc/",
+      "start": "2026-11-28T14:00:00+08:00",
+      "location": "",
+      "reviewStatus": null
+    }
+  ],
+  "duplicateCandidates": [],
+  "decisions": [],
+  "instructions": "在 review.html 中审核后下载 decisions，覆盖 public/review-decisions.json，再执行 collect.py run 重发布。"
+}

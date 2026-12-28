@@ -1,0 +1,694 @@
+[
+  {
+    "key": "library",
+    "url": "https://www.library.sh.cn/activity?libraryId=1&type=all",
+    "adapter": "library",
+    "robots_missing_reviewed": true,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "07:30",
+      "19:30"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "meetup",
+    "url": "https://www.meetup.com/find/cn--shanghai/",
+    "adapter": "meetup",
+    "robots_missing_reviewed": false,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "douban",
+    "url": "https://shanghai.douban.com/events/week-all",
+    "adapter": "douban",
+    "robots_missing_reviewed": true,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "museum",
+    "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+    "adapter": "museum",
+    "robots_missing_reviewed": true,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "gov",
+    "url": "https://www.shanghai.gov.cn/nw17239/20261029/b7ae71cbb0d4453c893c3417c8b8fa0c.html",
+    "adapter": "gov",
+    "robots_missing_reviewed": true,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:00",
+      "20:00"
+    ],
+    "max_requests_per_run": 1
+  },
+  {
+    "key": "huangpu",
+    "url": "https://www.hpqwhg.cn/",
+    "adapter": "huangpu",
+    "name": "黄浦区文化馆线索+详情拆分",
+    "enabled": true,
+    "robots_missing_reviewed": true,
+    "terms_reviewed": true,
+    "basis_reference": "public homepage news list; clue-only, always review-queued",
+    "scope": "public factual clues; detail split required",
+    "slots": [
+      "08:00",
+      "20:00"
+    ],
+    "max_requests_per_run": 8,
+    "follow_details": true
+  },
+  {
+    "key": "meetup_board",
+    "url": "https://www.meetup.com/find/cn--shanghai/board-games/",
+    "adapter": "meetup",
+    "robots_missing_reviewed": false,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_sports",
+    "url": "https://www.meetup.com/find/cn--shanghai/sports-fitness/",
+    "adapter": "meetup",
+    "robots_missing_reviewed": false,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_language",
+    "url": "https://www.meetup.com/language-exchangers-shanghai/",
+    "adapter": "meetup",
+    "robots_missing_reviewed": false,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "arena_cn",
+    "url": "https://www.mercedes-benzarena.com/activity.html",
+    "adapter": "arena",
+    "robots_missing_reviewed": true,
+    "scope": "public factual fields and source links only",
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "hdx_reading",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7&tag=%E8%AF%BB%E4%B9%A6&eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·读书筛选（上海线下）（标签页空，已关）",
+    "robots_missing_reviewed": false,
+    "enabled": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3,
+    "interest_tag": "读书",
+    "category_hint": "读书手作",
+    "layout_verified_fixture": true,
+    "note": "公开筛选 URL；EMPTY_RESULT 记失败不取消既有条目。线上版面变化需人工复核。"
+  },
+  {
+    "key": "arts_detail_a28b9ec6-297c-405b-9bb3-c9385ab0e1c4",
+    "url": "https://artsbird.com/csiaf/a28b9ec6-297c-405b-9bb3-c9385ab0e1c4",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a28b9989-23a7-4235-9142-69576d21d9e2",
+    "url": "https://artsbird.com/csiaf/a28b9989-23a7-4235-9142-69576d21d9e2",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a2858f2e-0e59-48b6-aeb7-8c9b9c1e74f3",
+    "url": "https://artsbird.com/csiaf/a2858f2e-0e59-48b6-aeb7-8c9b9c1e74f3",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a287b728-9163-47a4-a98b-7c7ecf27f51b",
+    "url": "https://artsbird.com/csiaf/a287b728-9163-47a4-a98b-7c7ecf27f51b",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a2859321-5eec-42b1-a4d1-93740f1848de",
+    "url": "https://artsbird.com/csiaf/a2859321-5eec-42b1-a4d1-93740f1848de",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a2879c15-6114-4b59-8341-4c41e772cc71",
+    "url": "https://artsbird.com/csiaf/a2879c15-6114-4b59-8341-4c41e772cc71",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a28595e4-c507-4ab2-8b53-24c10d557d93",
+    "url": "https://artsbird.com/csiaf/a28595e4-c507-4ab2-8b53-24c10d557d93",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a2879f4b-9966-471e-9b68-e3178aee0e2f",
+    "url": "https://artsbird.com/csiaf/a2879f4b-9966-471e-9b68-e3178aee0e2f",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a289bab3-a43f-40e4-92a6-305f1c4e23e7",
+    "url": "https://artsbird.com/csiaf/a289bab3-a43f-40e4-92a6-305f1c4e23e7",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a287a292-963c-4e28-99f6-3a9e89072ccd",
+    "url": "https://artsbird.com/csiaf/a287a292-963c-4e28-99f6-3a9e89072ccd",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a285a20f-6a12-4a1c-a7a2-774e7ffcd566",
+    "url": "https://artsbird.com/csiaf/a285a20f-6a12-4a1c-a7a2-774e7ffcd566",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a289bd96-52e1-41da-80dc-1549670390a2",
+    "url": "https://artsbird.com/csiaf/a289bd96-52e1-41da-80dc-1549670390a2",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a28797a3-e171-4627-aacb-171cd37d18d6",
+    "url": "https://artsbird.com/csiaf/a28797a3-e171-4627-aacb-171cd37d18d6",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a27fd649-644b-4ef0-8bf5-e109750cf6cf",
+    "url": "https://artsbird.com/csiaf/a27fd649-644b-4ef0-8bf5-e109750cf6cf",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a287b383-ad87-4e7c-8bd6-8b897b6ce80a",
+    "url": "https://artsbird.com/csiaf/a287b383-ad87-4e7c-8bd6-8b897b6ce80a",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a2895aae-debe-497e-a111-957be68f115d",
+    "url": "https://artsbird.com/csiaf/a2895aae-debe-497e-a111-957be68f115d",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a2875f76-ac1b-411d-a37c-e7a55dd33141",
+    "url": "https://artsbird.com/csiaf/a2875f76-ac1b-411d-a37c-e7a55dd33141",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a27fb24e-e302-471f-bf02-b9a1400f0e28",
+    "url": "https://artsbird.com/csiaf/a27fb24e-e302-471f-bf02-b9a1400f0e28",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a27fbd01-f086-4460-af22-3be333122e17",
+    "url": "https://artsbird.com/csiaf/a27fbd01-f086-4460-af22-3be333122e17",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a28b5aec-d78b-4011-aa00-c0bef2449db0",
+    "url": "https://artsbird.com/csiaf/a28b5aec-d78b-4011-aa00-c0bef2449db0",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "arts_detail_a287d81d-5a61-4c2c-9b41-e9dc0e8b9f31",
+    "url": "https://artsbird.com/csiaf/a287d81d-5a61-4c2c-9b41-e9dc0e8b9f31",
+    "adapter": "artsbird_detail",
+    "robots_missing_reviewed": true,
+    "enabled": true,
+    "terms_reviewed": true,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "meetup_group_0",
+    "url": "https://www.meetup.com/second-languages-communication-talkspace/",
+    "adapter": "meetup",
+    "name": "Second Languages&Cross Culture's Communication 多语言&多文化交流组",
+    "robots_missing_reviewed": false,
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_group_1",
+    "url": "https://www.meetup.com/language-mix/",
+    "adapter": "meetup",
+    "name": "Language Mix Shanghai",
+    "robots_missing_reviewed": false,
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_group_2",
+    "url": "https://www.meetup.com/inkwellshanghai/",
+    "adapter": "meetup",
+    "name": "The Inkwell",
+    "robots_missing_reviewed": false,
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_group_4",
+    "url": "https://www.meetup.com/jingan-gymnasium-badminton-social-event/",
+    "adapter": "meetup",
+    "name": "Jingan gymnasium badminton social event",
+    "robots_missing_reviewed": false,
+    "enabled": true,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "hdx_handmade",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7&tag=%E6%89%8B%E5%B7%A5&eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·手工筛选（上海线下）（标签页空，已关）",
+    "enabled": false,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "interest_tag": "手工",
+    "category_hint": "读书手作",
+    "layout_verified_fixture": true,
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "hdx_sports",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7&tag=%E8%BF%90%E5%8A%A8&eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·运动筛选（上海线下）（标签页空，已关）",
+    "enabled": false,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "interest_tag": "运动",
+    "category_hint": "球类运动",
+    "layout_verified_fixture": true,
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "shoac_browser",
+    "url": "https://www.shoac.com.cn/",
+    "adapter": "venue_browser",
+    "name": "上海东方艺术中心（浏览器渲染，默认关）",
+    "enabled": false,
+    "render": "playwright",
+    "robots_missing_reviewed": true,
+    "terms_reviewed": false,
+    "basis_reference": "rendered public DOM only; stop on challenge",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 1,
+    "browser_budget": 1
+  },
+  {
+    "key": "shgtheatre_browser",
+    "url": "https://www.shgtheatre.com/shtheatre/",
+    "adapter": "venue_browser",
+    "name": "上海大剧院（浏览器渲染，默认关）",
+    "enabled": false,
+    "render": "playwright",
+    "robots_missing_reviewed": true,
+    "terms_reviewed": false,
+    "basis_reference": "rendered public DOM only; stop on challenge",
+    "slots": [
+      "09:00",
+      "21:00"
+    ],
+    "max_requests_per_run": 1,
+    "browser_budget": 1
+  },
+  {
+    "key": "hdx_anime",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7&tag=%E5%8A%A8%E6%BC%AB&eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·动漫标签（线上空结果，已关闭）",
+    "enabled": false,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "interest_tag": "动漫",
+    "category_hint": "二次元",
+    "layout_verified_fixture": true,
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3,
+    "note": "tag=动漫 returns 0 cards; use general Shanghai list + classify"
+  },
+  {
+    "key": "hdx_cosplay",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7&tag=cosplay&eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·Cosplay筛选（上海线下）",
+    "enabled": true,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "interest_tag": "cosplay",
+    "category_hint": "二次元",
+    "layout_verified_fixture": true,
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_anime",
+    "url": "https://www.meetup.com/find/?keywords=anime&location=cn--shanghai&source=EVENTS",
+    "adapter": "meetup",
+    "name": "Meetup 上海 anime 关键词（robots 禁止，已关）",
+    "enabled": false,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "meetup_cosplay",
+    "url": "https://www.meetup.com/find/?keywords=cosplay&location=cn--shanghai&source=EVENTS",
+    "adapter": "meetup",
+    "name": "Meetup 上海 cosplay 关键词（robots 禁止，已关）",
+    "enabled": false,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 3
+  },
+  {
+    "key": "hdx_shanghai",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7&eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·上海线下总列表",
+    "enabled": true,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 5
+  },
+  {
+    "key": "hdx_shanghai_sh",
+    "url": "https://sh.huodongxing.com/eventlist?eventType=1",
+    "adapter": "huodongxing",
+    "name": "活动行·上海站线下列表",
+    "enabled": true,
+    "robots_missing_reviewed": false,
+    "terms_reviewed": false,
+    "basis_reference": "public factual fields and source links only",
+    "slots": [
+      "08:30",
+      "20:30"
+    ],
+    "max_requests_per_run": 5
+  }
+]

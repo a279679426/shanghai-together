@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-01T19:39:47+08:00",
+  "published": 97,
+  "targets": {
+    "social_ge_20": true,
+    "culture_ge_20": true,
+    "entertainment_ge_20": true,
+    "social_organizers_ge_5": true,
+    "traceable_100pct": true,
+    "complete_required_fields": true
+  },
+  "counts": {
+    "social": 32,
+    "culture_family": 26,
+    "entertainment": 39,
+    "organizers": 28
+  },
+  "note": "这是结构验收看板，不等于人工抽检≥95%或连续7天运行已达成。"
+}

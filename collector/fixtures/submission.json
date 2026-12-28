@@ -1,0 +1,14 @@
+[
+  {
+    "source": "organizer_submission",
+    "source_record_id": "org-boardgame-20261108",
+    "title": "徐汇周末新手桌游局",
+    "location_raw": "上海市徐汇区测试路 88 号",
+    "start_at": "2026-11-08T14:00:00+08:00",
+    "end_at": "2026-11-08T17:00:00+08:00",
+    "source_url": "https://example.org/events/boardgame-nov8",
+    "category": "桌游棋类",
+    "price": "30元",
+    "note": "虚构投稿样例，仅供离线导入测试。"
+  }
+]

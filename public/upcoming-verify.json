@@ -1,0 +1,97 @@
+{
+  "at": "2026-11-05T12:55:28+08:00",
+  "count": 13,
+  "events": [
+    {
+      "id": "artsbird-a2879cde-5d79-4e62-984a-37161d98d89a",
+      "name": "梵克雅宝舞蹈映像 奥拉‧玛齐耶斯嘉《洛伊・富勒：研究》",
+      "start": "2026-11-05T14:00:00+08:00",
+      "url": "https://artsbird.com/csiaf/a2879c15-6114-4b59-8341-4c41e772cc71",
+      "checkedAt": "2026-11-01T19:26:57+08:00"
+    },
+    {
+      "id": "meetup-317008106",
+      "name": "Adult Skateboard Lesson",
+      "start": "2026-11-05T19:00:00+08:00",
+      "url": "https://www.meetup.com/iconx-skateboarding-shanghai/events/317008106/",
+      "checkedAt": "2026-11-01T19:21:04+08:00"
+    },
+    {
+      "id": "artsbird-a285980c-a326-4161-973e-1831cbe23369",
+      "name": "维京格尔·奥拉夫松钢琴独奏音乐会",
+      "start": "2026-11-05T19:30:00+08:00",
+      "url": "https://artsbird.com/csiaf/a28595e4-c507-4ab2-8b53-24c10d557d93",
+      "checkedAt": "2026-11-01T19:27:00+08:00"
+    },
+    {
+      "id": "artsbird-a287b7de-c71d-48ba-aac2-64bad47b36c5",
+      "name": "河北省歌舞剧院 舞剧《颜真卿》",
+      "start": "2026-11-05T19:30:00+08:00",
+      "url": "https://artsbird.com/csiaf/a287b728-9163-47a4-a98b-7c7ecf27f51b",
+      "checkedAt": "2026-11-01T19:26:50+08:00"
+    },
+    {
+      "id": "arena-a06ba54d9acee553fa0a",
+      "name": "2026肖战［出口·我们］巡回演唱会-上海站",
+      "start": "2026-11-06",
+      "url": "https://www.mercedes-benzarena.com/activity.html",
+      "checkedAt": "2026-11-01T19:22:59+08:00"
+    },
+    {
+      "id": "artsbird-a2879f8b-e30d-4862-81cf-511144fe516a",
+      "name": "梵克雅宝舞蹈映像 罗宾·奥林《轮上昂然》",
+      "start": "2026-11-06T16:00:00+08:00",
+      "url": "https://artsbird.com/csiaf/a2879f4b-9966-471e-9b68-e3178aee0e2f",
+      "checkedAt": "2026-11-01T19:27:03+08:00"
+    },
+    {
+      "id": "library-29815e6eca437c512c79",
+      "name": "【讲座】一展一世界vol.9 十件艺术品，见证中国审美改变世界",
+      "start": "2026-11-06T19:00:00+08:00",
+      "url": "https://www.library.sh.cn/activity?libraryId=1&type=all",
+      "checkedAt": "2026-11-01T19:21:00+08:00"
+    },
+    {
+      "id": "meetup-317186193",
+      "name": "Friday Shanghai Language Talkspace",
+      "start": "2026-11-06T19:00:00+08:00",
+      "url": "https://www.meetup.com/second-languages-communication-talkspace/events/317186193/",
+      "checkedAt": "2026-11-01T19:21:04+08:00"
+    },
+    {
+      "id": "meetup-317219424",
+      "name": "Friday World Folks Meetup (31 spots only)",
+      "start": "2026-11-06T19:00:00+08:00",
+      "url": "https://www.meetup.com/language-exchangers-shanghai/events/317219424/",
+      "checkedAt": "2026-11-01T19:21:04+08:00"
+    },
+    {
+      "id": "artsbird-a289baf3-6a18-408b-b3f2-84a9d6bbcdaa",
+      "name": "黑龙江省京剧院 京剧《战洪州》",
+      "start": "2026-11-06T19:15:00+08:00",
+      "url": "https://artsbird.com/csiaf/a289bab3-a43f-40e4-92a6-305f1c4e23e7",
+      "checkedAt": "2026-11-01T19:27:06+08:00"
+    },
+    {
+      "id": "meetup-317220151",
+      "name": "2026 Shanghai Pub Crawl (#1 Bar-hopping/night life) 15-30 people per event",
+      "start": "2026-11-06T21:00:00+08:00",
+      "url": "https://www.meetup.com/shanghaipubcrawl/events/317220151/",
+      "checkedAt": "2026-11-01T19:21:04+08:00"
+    },
+    {
+      "id": "gov-2e5b06dc6e47fa42a503",
+      "name": "“小小观察家”系列活动：人类食谱中的植物——寻找食用植物",
+      "start": "2026-11-07T09:30:00+08:00",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261029/b7ae71cbb0d4453c893c3417c8b8fa0c.html",
+      "checkedAt": "2026-11-01T19:21:00+08:00"
+    },
+    {
+      "id": "library-348c0b335c6a9223eae0",
+      "name": "【阅推活动】梦想读书会第四季主赛区第29场：“四济”小书房/苗苗读书班｜熊猫寻友记·双语绘本手工会",
+      "start": "2026-11-07T10:00:00+08:00",
+      "url": "https://www.library.sh.cn/activity?libraryId=1&type=all",
+      "checkedAt": "2026-11-01T19:21:00+08:00"
+    }
+  ]
+}

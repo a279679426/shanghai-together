@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-11-05",
+  "unitTests": {
+    "passed": 32,
+    "failed": 0
+  },
+  "collectorVersion": "0.4.0",
+  "features": {
+    "canonicalModel": true,
+    "reviewDecisions": true,
+    "duplicateCandidates": true,
+    "scheduleLocks": true,
+    "dailyBudget": true,
+    "etagCache": true,
+    "organizerImport": true,
+    "aiImport": true,
+    "reviewUi": true,
+    "reviewLocalApi": true,
+    "cronScript": true,
+    "cronInstallScript": true,
+    "huangpuDetailSplit": true,
+    "huodongxingLifeFilters": true,
+    "changeFeed": true,
+    "sourceHealthAlerts": true,
+    "verifyUpcoming": true,
+    "cacheCleanup": true,
+    "acceptanceReport": true,
+    "browserVenueAdapter": "optional_playwright_disabled_by_default",
+    "launchdAgent": "installed_local"
+  },
+  "automatedSchedule": "launchd_installed_observe_7_days",
+  "browserRendering": "optional_disabled_by_default",
+  "docs": [
+    "README.md",
+    "PLAN-STATUS.md",
+    "AI-STATUS.md"
+  ],
+  "notes": "Operational 7-day SLA and human sampling remain post-deploy. Production DeepSeek secret separate."
+}

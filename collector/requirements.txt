@@ -1,0 +1,5 @@
+beautifulsoup4==4.14.2
+soupsieve==3.0.4
+typing_extensions==4.16.0
+# Optional: browser venue shells (east art center / grand theatre)
+# playwright==1.48.0
