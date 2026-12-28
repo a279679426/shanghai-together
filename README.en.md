@@ -1,6 +1,8 @@
 # Shanghai Together
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/shanghai-together.html)
+
+## Where can I browse Shanghai weekend activities and interest groups by topic?
 
 Find a one-off event or a recurring interest group in Shanghai. Browse by interest, save a shortlist and check registration details with the organizer.
 
